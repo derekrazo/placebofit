@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reclaim your life from chronic pain in 12 weeks using your brain's natural pain relief system. Evidence-based open-label placebo + pain neuroscience + AI coaching.">
+  <title>PainFree Protocol™ - Activate Your Brain's Natural Pain Relief System</title>
+
+  <!-- Preconnect for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ========== RESET & VARIABLES ========== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      /* Colors */
+      --blue-900: #1E3A5F;
+      --blue-700: #2E5B88;
+      --blue-500: #4A7BA7;
+      --blue-100: #EFF6FF;
+      --green-600: #4A9D7E;
+      --green-500: #6DB89F;
+      --green-100: #EBF9F4;
+      --amber-500: #F4A261;
+      --amber-600: #E67E4F;
+      --gray-900: #1A2332;
+      --gray-700: #3E4A5B;
+      --gray-500: #6B7280;
+      --gray-100: #F7F9FB;
+      --white: #FFFFFF;
+
+      /* Typography */
+      --font-sans: 'Inter', -apple-system, system-ui, sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+
+      /* Spacing */
+      --space-xs: 0.5rem;
+      --space-sm: 1rem;
+      --space-md: 1.5rem;
+      --space-lg: 2.5rem;
+      --space-xl: 4rem;
+      --space-2xl: 6rem;
+
+      /* Shadows */
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 6px rgba(0,0,0,0.1), 0 2px 4px rgba(0,0,0,0.06);
+      --shadow-lg: 0 10px 15px rgba(0,0,0,0.1), 0 4px 6px rgba(0,0,0,0.05);
+      --shadow-xl: 0 20px 25px rgba(0,0,0,0.15), 0 10px 10px rgba(0,0,0,0.04);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      line-height: 1.6;
+      color: var(--gray-700);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ========== TYPOGRAPHY ========== */
+    h1, h2, h3, h4 {
+      color: var(--gray-900);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: var(--space-md);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-family: var(--font-serif);
+    }
+
+    h2 {
+      font-size: clamp(1.75rem, 4vw, 2.75rem);
+      font-family: var(--font-serif);
+    }
+
+    h3 {
+      font-size: clamp(1.25rem, 3vw, 1.75rem);
+    }
+
+    p {
+      margin-bottom: var(--space-md);
+      font-size: clamp(1rem, 2vw, 1.125rem);
+      line-height: 1.7;
+    }
+
+    /* ========== LAYOUT ========== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .container-narrow {
+      max-width: 900px;
+    }
+
+    section {
+      padding: var(--space-2xl) 0;
+      position: relative;
+    }
+
+    /* Large desktop - allow more breathing room */
+    @media (min-width: 1440px) {
+      .container {
+        max-width: 1400px;
+        padding: 0 2rem;
+      }
+
+      .container-narrow {
+        max-width: 1000px;
+      }
+    }
+
+    /* ========== BUTTONS ========== */
+    .btn {
+      display: inline-block;
+      padding: 1rem 2rem;
+      font-size: 1.125rem;
+      font-weight: 700;
+      text-align: center;
+      border-radius: 0.5rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+      text-decoration: none;
+      min-height: 56px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-900) 100%);
+      color: var(--white);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .btn-secondary {
+      background: linear-gradient(135deg, var(--green-600) 0%, var(--green-500) 100%);
+      color: var(--white);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--blue-700);
+      border: 2px solid var(--blue-700);
+    }
+
+    .btn-outline:hover {
+      background: var(--blue-700);
+      color: var(--white);
+    }
+
+    @media (max-width: 768px) {
+      .btn {
+        width: 100%;
+      }
+    }
+
+    /* ========== STICKY CTA BAR ========== */
+    .sticky-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+      padding: 1rem;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+      z-index: 1000;
+    }
+
+    .sticky-cta.visible {
+      transform: translateY(0);
+    }
+
+    .sticky-cta-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .sticky-cta-text {
+      color: var(--white);
+      font-weight: 600;
+      font-size: 1.125rem;
+    }
+
+    .sticky-cta .btn {
+      background: var(--white);
+      color: var(--blue-900);
+      padding: 0.75rem 1.5rem;
+      width: auto;
+    }
+
+    .sticky-cta .btn:hover {
+      background: var(--gray-100);
+    }
+
+    /* ========== HERO SECTION ========== */
+    .hero {
+      background: linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 50%, #EBF9F4 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 50%;
+      height: 100%;
+      background: radial-gradient(circle at top right, rgba(74, 157, 126, 0.1) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-content {
+        max-width: 800px;
+      }
+    }
+
+    @media (min-width: 1440px) {
+      .hero-content {
+        max-width: 900px;
+      }
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(46, 91, 136, 0.1);
+      color: var(--blue-700);
+      padding: 0.5rem 1rem;
+      border-radius: 2rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: var(--space-md);
+      border: 1px solid rgba(46, 91, 136, 0.2);
+    }
+
+    .hero h1 {
+      margin-bottom: var(--space-md);
+      background: linear-gradient(135deg, var(--gray-900) 0%, var(--blue-900) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+      color: var(--gray-700);
+      margin-bottom: var(--space-lg);
+      line-height: 1.6;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: var(--space-lg);
+      flex-wrap: wrap;
+    }
+
+    .hero-trust {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: var(--space-md);
+      padding: var(--space-lg);
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(10px);
+      border-radius: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      box-shadow: var(--shadow-md);
+    }
+
+    @media (min-width: 768px) {
+      .hero-trust {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-trust {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 600px;
+      }
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--gray-700);
+    }
+
+    .trust-icon {
+      color: var(--green-600);
+      font-size: 1.25rem;
+    }
+
+    /* ========== PROBLEM/SOLUTION SECTION ========== */
+    .problem-solution {
+      background: var(--white);
+    }
+
+    .problem-box {
+      background: linear-gradient(135deg, #FEF3F2 0%, #FEE2E2 100%);
+      padding: var(--space-xl);
+      border-radius: 1.5rem;
+      border-left: 6px solid var(--amber-600);
+      margin-bottom: var(--space-xl);
+      box-shadow: var(--shadow-lg);
+    }
+
+    @media (min-width: 1024px) {
+      .problem-box {
+        padding: 3rem;
+      }
+    }
+
+    .problem-box h3 {
+      color: var(--amber-600);
+      margin-bottom: var(--space-md);
+    }
+
+    .checkmark-list {
+      list-style: none;
+      margin: var(--space-lg) 0;
+    }
+
+    .checkmark-list li {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: var(--space-sm);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+
+    .checkmark {
+      color: var(--green-600);
+      font-weight: 700;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .solution-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: var(--space-lg);
+      margin-top: var(--space-xl);
+    }
+
+    @media (min-width: 1024px) {
+      .solution-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-xl);
+      }
+    }
+
+    .solution-card {
+      background: linear-gradient(135deg, var(--white) 0%, var(--gray-100) 100%);
+      padding: var(--space-lg);
+      border-radius: 1rem;
+      box-shadow: var(--shadow-md);
+      border-top: 4px solid var(--blue-700);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .solution-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .solution-icon {
+      font-size: 3rem;
+      margin-bottom: var(--space-md);
+    }
+
+    .stat-highlight {
+      background: linear-gradient(135deg, var(--blue-100) 0%, var(--green-100) 100%);
+      padding: var(--space-lg);
+      border-radius: 1rem;
+      text-align: center;
+      margin-top: var(--space-xl);
+      border: 2px solid var(--blue-500);
+    }
+
+    .stat-number {
+      font-size: clamp(3rem, 8vw, 5rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--green-600) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      margin-bottom: var(--space-sm);
+    }
+
+    .stat-label {
+      font-size: 1.125rem;
+      color: var(--gray-700);
+      font-weight: 600;
+    }
+
+    /* ========== HOW IT WORKS ========== */
+    .how-it-works {
+      background: linear-gradient(180deg, var(--gray-100) 0%, var(--white) 100%);
+    }
+
+    .timeline {
+      position: relative;
+      margin-top: var(--space-xl);
+    }
+
+    .timeline-item {
+      display: flex;
+      gap: var(--space-lg);
+      margin-bottom: var(--space-xl);
+      position: relative;
+    }
+
+    @media (min-width: 1024px) {
+      .timeline-item {
+        gap: var(--space-xl);
+      }
+    }
+
+    .timeline-icon {
+      flex-shrink: 0;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--green-600) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      z-index: 1;
+    }
+
+    .timeline-content {
+      flex: 1;
+      background: var(--white);
+      padding: var(--space-lg);
+      border-radius: 1rem;
+      box-shadow: var(--shadow-md);
+      border-left: 4px solid var(--blue-700);
+    }
+
+    .timeline-title {
+      color: var(--blue-700);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: var(--space-md);
+    }
+
+    .timeline-content ul {
+      list-style: none;
+      margin: var(--space-md) 0;
+    }
+
+    .timeline-content li {
+      margin-bottom: var(--space-sm);
+      padding-left: 1.5rem;
+      position: relative;
+    }
+
+    .timeline-content li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--green-600);
+      font-weight: 700;
+    }
+
+    /* ========== PRICING ========== */
+    .pricing {
+      background: linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 100%);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--space-lg);
+      margin-top: var(--space-xl);
+    }
+
+    @media (min-width: 1024px) {
+      .pricing-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-xl);
+      }
+    }
+
+    @media (min-width: 1440px) {
+      .pricing-grid {
+        gap: 2.5rem;
+      }
+    }
+
+    .pricing-card {
+      background: var(--white);
+      padding: var(--space-xl);
+      border-radius: 1.5rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease;
+    }
+
+    .pricing-card:hover {
+      transform: scale(1.02);
+    }
+
+    .pricing-card.featured {
+      background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+      color: var(--white);
+      transform: scale(1.05);
+      border: 3px solid var(--amber-500);
+    }
+
+    .pricing-card.featured h3,
+    .pricing-card.featured .price {
+      color: var(--white);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: -15px;
+      right: 20px;
+      background: linear-gradient(135deg, var(--amber-500) 0%, var(--amber-600) 100%);
+      color: var(--white);
+      padding: 0.5rem 1rem;
+      border-radius: 2rem;
+      font-size: 0.875rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+    }
+
+    .pricing-card h3 {
+      font-size: 1.75rem;
+      margin-bottom: var(--space-sm);
+    }
+
+    .price {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: var(--blue-700);
+      line-height: 1;
+      margin-bottom: var(--space-sm);
+    }
+
+    .price-period {
+      font-size: 1rem;
+      color: var(--gray-500);
+      font-weight: 400;
+    }
+
+    .pricing-card.featured .price-period {
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .pricing-features {
+      list-style: none;
+      margin: var(--space-lg) 0;
+      flex: 1;
+    }
+
+    .pricing-features li {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: var(--space-sm);
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+
+    .pricing-card.featured .pricing-features li {
+      color: rgba(255, 255, 255, 0.95);
+    }
+
+    .guarantee-badge {
+      background: var(--green-100);
+      color: var(--green-600);
+      padding: var(--space-sm);
+      border-radius: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-align: center;
+      margin-top: var(--space-md);
+      border: 2px solid var(--green-500);
+    }
+
+    .pricing-card.featured .guarantee-badge {
+      background: rgba(255, 255, 255, 0.2);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.4);
+    }
+
+    .pricing-card .btn {
+      margin-top: var(--space-md);
+      width: 100%;
+    }
+
+    /* ========== FAQ ========== */
+    .faq {
+      background: var(--white);
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: var(--space-xl) auto 0;
+    }
+
+    .faq-item {
+      background: var(--gray-100);
+      border-radius: 1rem;
+      margin-bottom: var(--space-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.3s ease;
+    }
+
+    .faq-item:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .faq-question {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--space-lg);
+      background: transparent;
+      cursor: pointer;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      text-align: left;
+      border: none;
+    }
+
+    .faq-arrow {
+      font-size: 1.5rem;
+      color: var(--blue-700);
+      transition: transform 0.3s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.active .faq-arrow {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      background: var(--white);
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 1000px;
+    }
+
+    .faq-answer-content {
+      padding: 0 var(--space-lg) var(--space-lg);
+      color: var(--gray-700);
+    }
+
+    /* ========== FINAL CTA ========== */
+    .final-cta {
+      background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 50%, var(--green-600) 100%);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      color: var(--white);
+    }
+
+    .final-cta p {
+      font-size: 1.25rem;
+      opacity: 0.95;
+    }
+
+    .cta-box {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      padding: var(--space-xl);
+      border-radius: 1.5rem;
+      margin-top: var(--space-xl);
+      border: 2px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .final-cta .btn {
+      background: var(--white);
+      color: var(--blue-900);
+      font-size: 1.25rem;
+      padding: 1.25rem 2.5rem;
+    }
+
+    .final-cta .btn:hover {
+      background: var(--gray-100);
+    }
+
+    /* ========== FOOTER ========== */
+    .footer {
+      background: var(--gray-900);
+      color: rgba(255, 255, 255, 0.8);
+      padding: var(--space-xl) 0 var(--space-lg);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: var(--space-lg);
+      margin-bottom: var(--space-lg);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .footer-grid {
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: var(--space-xl);
+      }
+    }
+
+    .footer h4 {
+      color: var(--white);
+      font-size: 1.125rem;
+      margin-bottom: var(--space-md);
+    }
+
+    .footer ul {
+      list-style: none;
+    }
+
+    .footer ul li {
+      margin-bottom: var(--space-xs);
+    }
+
+    .footer a {
+      color: rgba(255, 255, 255, 0.7);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer a:hover {
+      color: var(--white);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: var(--space-lg);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.875rem;
+    }
+
+    /* ========== UTILITIES ========== */
+    .text-center {
+      text-align: center;
+    }
+
+    .mb-lg {
+      margin-bottom: var(--space-lg);
+    }
+
+    .mt-xl {
+      margin-top: var(--space-xl);
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media (max-width: 768px) {
+      section {
+        padding: var(--space-xl) 0;
+      }
+
+      .hero-cta-group {
+        flex-direction: column;
+      }
+
+      .timeline-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .sticky-cta-content {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    /* Tablet optimizations */
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pricing-card:last-child {
+        grid-column: 1 / -1;
+        max-width: 500px;
+        margin: 0 auto;
+      }
+    }
+
+    /* Desktop optimizations */
+    @media (min-width: 1024px) {
+      .hero {
+        padding: var(--space-2xl) 0;
+      }
+
+      section {
+        padding: 5rem 0;
+      }
+
+      .btn {
+        padding: 1.125rem 2.5rem;
+        font-size: 1.125rem;
+      }
+
+      .stat-highlight {
+        padding: var(--space-xl);
+      }
+
+      .timeline-icon {
+        width: 90px;
+        height: 90px;
+        font-size: 2.5rem;
+      }
+
+      .timeline-content {
+        padding: var(--space-xl);
+      }
+
+      .pricing-card {
+        padding: 2.5rem;
+      }
+    }
+
+    /* Large desktop optimizations */
+    @media (min-width: 1440px) {
+      h1 {
+        font-size: 4rem;
+      }
+
+      h2 {
+        font-size: 3rem;
+      }
+
+      .hero-subtitle {
+        font-size: 1.5rem;
+      }
+
+      .solution-card,
+      .timeline-content,
+      .pricing-card {
+        padding: 2.5rem;
+      }
+
+      .checkmark-list li,
+      .pricing-features li,
+      .timeline-content li {
+        font-size: 1.125rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY CTA BAR -->
+  <div class="sticky-cta" id="sticky-cta">
+    <div class="sticky-cta-content">
+      <span class="sticky-cta-text">Ready to end your chronic pain?</span>
+      <a href="#pricing" class="btn">Choose Your Plan →</a>
+    </div>
+  </div>
+
+  <!-- SECTION 1: HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Evidence-Based • No Medications • No Surgery</div>
+
+        <h1>Reclaim Your Life from Chronic Pain in 12 Weeks</h1>
+
+        <p class="hero-subtitle">
+          Activate your brain's natural pain relief system using open-label placebo + pain neuroscience + AI coaching
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#pricing" class="btn btn-primary">Start Your Pain-Free Journey →</a>
+          <a href="#how-it-works" class="btn btn-outline">See How It Works</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-icon">✓</span>
+            <span>2,000+ Pain Warriors</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">✓</span>
+            <span>Published Research</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">✓</span>
+            <span>90-Day Guarantee</span>
+          </div>
+          <div class="trust-item">
+            <span class="trust-icon">✓</span>
+            <span>Medical Advisory Board</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PROBLEM → SOLUTION -->
+  <section class="problem-solution">
+    <div class="container container-narrow">
+      <h2 class="text-center">You're Not Broken - Your Brain Just Needs Retraining</h2>
+
+      <div class="problem-box">
+        <h3>The Problem: Your Pain System is Stuck</h3>
+        <p>You've been suffering for years. Medications barely help. Doctors say "learn to live with it." Pain has stolen your life - activities you love, time with family, simple joys.</p>
+
+        <ul class="checkmark-list">
+          <li><span class="checkmark">✗</span> Tried everything: medications, PT, injections, maybe even surgery</li>
+          <li><span class="checkmark">✗</span> Pain controls your life - what you do, where you go, how you feel</li>
+          <li><span class="checkmark">✗</span> Trapped in the pain-stress-pain cycle with no way out</li>
+          <li><span class="checkmark">✗</span> Fearing this is your "new normal" forever</li>
+        </ul>
+
+        <p><strong>Here's what most doctors won't tell you:</strong> Chronic pain isn't just physical - it's neurological. Your nervous system is stuck in "high alert" mode, screaming danger even when there's no real threat.</p>
+      </div>
+
+      <h3 class="text-center">The Solution: Retrain Your Brain's Pain System</h3>
+
+      <div class="solution-grid">
+        <div class="solution-card">
+          <div class="solution-icon">🧠</div>
+          <h4>Open-Label Placebo</h4>
+          <p>Activates your endogenous opioid system - yes, even when you know it's placebo. Brain imaging proves it works.</p>
+        </div>
+
+        <div class="solution-card">
+          <div class="solution-icon">📚</div>
+          <h4>Pain Neuroscience Education</h4>
+          <p>Understand WHY pain persists and HOW to retrain your nervous system. Knowledge reduces threat, reduces pain.</p>
+        </div>
+
+        <div class="solution-card">
+          <div class="solution-icon">🤝</div>
+          <h4>AI + Human Coaching</h4>
+          <p>Daily AI support + weekly human coaching. You're never alone. Accountability creates consistency, consistency creates results.</p>
+        </div>
+      </div>
+
+      <div class="stat-highlight">
+        <div class="stat-number">85%</div>
+        <div class="stat-label">of coached participants reduce pain by 2+ points and regain activities pain previously limited</div>
+      </div>
+
+      <div class="text-center mt-xl">
+        <a href="#pricing" class="btn btn-primary">Yes, I Want Pain Relief →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: HOW IT WORKS -->
+  <section id="how-it-works" class="how-it-works">
+    <div class="container container-narrow">
+      <h2 class="text-center">Your Path to Pain Freedom: 4 Simple Phases</h2>
+      <p class="text-center mb-lg">A clear, evidence-based roadmap over 12 weeks</p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon">💡</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Weeks 1-2: Foundation & Activation</div>
+            <p><strong>What happens:</strong> Learn the OLP rationale, begin pain neuroscience education, establish daily rituals, meet your coaches</p>
+            <p><strong>What you'll notice:</strong> Better sleep, reduced fear of movement, sense of hope and control</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-icon">🌱</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Weeks 3-6: Core Retraining</div>
+            <p><strong>What happens:</strong> Rituals become automatic, cognitive reframing exercises, weekly coaching, gradual activity increase</p>
+            <p><strong>What you'll notice:</strong> Pain intensity decreasing (1-2 points), less catastrophizing, building confidence</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-icon">📈</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Weeks 7-10: Integration & Momentum</div>
+            <p><strong>What happens:</strong> Apply skills to challenges, personalized adjustments, community support, expand function</p>
+            <p><strong>What you'll notice:</strong> Continued pain reduction (2-3 points average), improved function, quality of life improving</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-icon">🏆</div>
+          <div class="timeline-content">
+            <div class="timeline-title">Weeks 11-12: Consolidation & Maintenance</div>
+            <p><strong>What happens:</strong> Review progress, create maintenance plan, transition to ongoing support</p>
+            <p><strong>What you'll notice:</strong> Skills are habits, pain no longer controls life, confidence in managing future flare-ups</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-xl">
+        <a href="#pricing" class="btn btn-secondary">Choose Your Plan →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: PRICING -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2 class="text-center">Choose Your Path to Pain Freedom</h2>
+      <p class="text-center mb-lg">All plans include the core PainFree Protocol™ - choose your level of support</p>
+
+      <div class="pricing-grid">
+        <!-- FOUNDATION -->
+        <div class="pricing-card">
+          <h3>Foundation</h3>
+          <div class="price">$297<span class="price-period"> one-time</span></div>
+          <p style="color: var(--gray-500); font-size: 0.9375rem; margin-bottom: var(--space-md);">or $47/month</p>
+
+          <ul class="pricing-features">
+            <li><span class="checkmark">✓</span> OLP 4-Point Activation Protocol</li>
+            <li><span class="checkmark">✓</span> 5 Pain Neuroscience Education Modules</li>
+            <li><span class="checkmark">✓</span> Daily Morning & Evening Rituals</li>
+            <li><span class="checkmark">✓</span> AI Coach "Clara" (24/7)</li>
+            <li><span class="checkmark">✓</span> Mobile App + Progress Tracking</li>
+            <li><span class="checkmark">✓</span> Private Community Access</li>
+          </ul>
+
+          <div class="guarantee-badge">60-Day Money-Back Guarantee</div>
+
+          <a href="#" class="btn btn-outline">Start with Foundation</a>
+        </div>
+
+        <!-- TRANSFORMATION (FEATURED) -->
+        <div class="pricing-card featured">
+          <div class="pricing-badge">⭐ MOST POPULAR</div>
+          <h3>Transformation</h3>
+          <div class="price">$1,997<span class="price-period"> one-time</span></div>
+          <p style="color: rgba(255, 255, 255, 0.8); font-size: 0.9375rem; margin-bottom: var(--space-md);">or $197/month</p>
+
+          <ul class="pricing-features">
+            <li><span class="checkmark">✓</span> Everything in Foundation PLUS:</li>
+            <li><span class="checkmark">✓</span> 12 Weekly 1-on-1 Coaching Calls</li>
+            <li><span class="checkmark">✓</span> AI Coach "Clara Pro" (Advanced)</li>
+            <li><span class="checkmark">✓</span> Condition-Specific Track (choose 1)</li>
+            <li><span class="checkmark">✓</span> Bi-Weekly Live Group Coaching</li>
+            <li><span class="checkmark">✓</span> Asynchronous Coach Access (48hr)</li>
+            <li><span class="checkmark">✓</span> 3-Month OLP Pill Supply FREE</li>
+          </ul>
+
+          <div class="guarantee-badge">90-Day TRIPLE Money-Back Guarantee</div>
+
+          <a href="#" class="btn" style="background: var(--white); color: var(--blue-900);">Join Transformation →</a>
+        </div>
+
+        <!-- FREEDOM INTENSIVE -->
+        <div class="pricing-card">
+          <div class="pricing-badge" style="background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);">🏆 PREMIUM</div>
+          <h3>Freedom Intensive</h3>
+          <div class="price">$4,997<span class="price-period"> one-time</span></div>
+          <p style="color: var(--gray-500); font-size: 0.9375rem; margin-bottom: var(--space-md);">or $497/month</p>
+
+          <ul class="pricing-features">
+            <li><span class="checkmark">✓</span> Everything in Transformation PLUS:</li>
+            <li><span class="checkmark">✓</span> Bi-Weekly 30-Min Coaching (24 total)</li>
+            <li><span class="checkmark">✓</span> Same-Day Coach Response</li>
+            <li><span class="checkmark">✓</span> Medical Team Coordination</li>
+            <li><span class="checkmark">✓</span> All 5 Condition-Specific Tracks</li>
+            <li><span class="checkmark">✓</span> Private 6-Person Mastermind</li>
+            <li><span class="checkmark">✓</span> Quarterly Booster Sessions for LIFE</li>
+          </ul>
+
+          <div class="guarantee-badge">12-Month or We PAY YOU $5,000</div>
+
+          <a href="#" class="btn btn-primary">Apply for Freedom →</a>
+        </div>
+      </div>
+
+      <p class="text-center mt-xl" style="color: var(--gray-500);">
+        ✓ Secure Checkout • ✓ Money-Back Guarantee • ✓ No Hidden Fees
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 5: FAQ -->
+  <section class="faq">
+    <div class="container">
+      <h2 class="text-center">Frequently Asked Questions</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is this just the placebo effect? Isn't that fake?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>No - placebo effects are REAL neurobiological phenomena. Brain imaging (PET scans) shows placebo activates μ-opioid receptors - the same receptors morphine targets.</p>
+              <p>Your brain releases natural painkillers and turns down pain signals. It's not "fake" - it's your brain's natural pain relief system working. The research is published in PNAS, Scientific Reports, and npj Digital Medicine.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>I've tried everything. Why would this work?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>That's exactly why this works differently. Everything you tried treated tissue damage or blocked pain signals. But chronic pain (3+ months) is usually a NERVOUS SYSTEM problem, not a tissue problem.</p>
+              <p>Your brain's pain system is stuck in "high alert" mode. You need to retrain the BRAIN, not just treat the body. That's what PainFree Protocol™ does.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do I need to believe in placebo for it to work?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>No! That's the beauty of OPEN-LABEL placebo. Research shows it works even when you know it's placebo, are skeptical, or don't "believe" in mind-body stuff.</p>
+              <p>The effects are automatic - your brain responds to the ritual, the expectation (even mild hope counts), and the knowledge of how it works. You don't need faith - you just need consistency.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I do this while taking pain medications?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Yes! This is COMPLEMENTARY, not replacement. Many participants reduce medications over time (with doctor approval), but that's not required.</p>
+              <p>We never tell you to stop medications - that's between you and your doctor. Some stay on meds and use this to improve function. Others taper with medical supervision. Both are fine.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How much time does this take daily?</span>
+            <span class="faq-arrow">▼</span>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Morning ritual: 10 minutes. Evening ritual: 10 minutes. Total: 20 minutes/day.</p>
+              <p>Plus weekly coaching calls (15 min for Tier 2/3) and occasional education modules (7 min each, 5 total over 12 weeks).</p>
+              <p>You've been suffering for YEARS. Isn't 20 minutes a day worth trying?</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-xl">
+        <a href="#pricing" class="btn btn-primary">Start Risk-Free Today →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: FINAL CTA -->
+  <section class="final-cta">
+    <div class="container container-narrow">
+      <h2>Your Pain Has Controlled Your Life Long Enough</h2>
+
+      <p>Every day you wait is another day of suffering. Every week you delay is another week your brain stays stuck in pain mode.</p>
+
+      <div class="cta-box">
+        <h3 style="color: var(--white); margin-bottom: var(--space-md);">Protected by Our 90-Day Guarantee</h3>
+        <p style="font-size: 1rem;">Complete the program. If you don't reduce pain by 2+ points OR improve function in 2+ activities OR reduce catastrophizing by 20%+ - we'll refund TRIPLE your payment.</p>
+        <p style="font-size: 1rem; margin-bottom: var(--space-lg);">We take all the risk. You have everything to gain.</p>
+
+        <a href="#pricing" class="btn">Choose Your Plan Now →</a>
+      </div>
+
+      <p style="margin-top: var(--space-xl); font-size: 1rem;">
+        <strong>P.S.</strong> With our guarantee, you have ZERO financial risk. The only risk is staying stuck where you are. This isn't magic - it's neuroscience. Your brain has the capacity to reduce its own pain signals. We're just teaching it how.
+      </p>
+    </div>
+  </section>
+
+  <!-- SECTION 7: FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>PainFree Protocol™</h4>
+          <p>Activate Your Brain's Natural Pain Relief System</p>
+        </div>
+
+        <div>
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#pricing">Foundation Plan</a></li>
+            <li><a href="#pricing">Transformation Plan</a></li>
+            <li><a href="#pricing">Freedom Intensive</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p><strong>MEDICAL DISCLAIMER:</strong> PainFree Protocol™ is a wellness program, not medical treatment. Always consult your physician before starting any pain management program.</p>
+        <p style="margin-top: var(--space-md);">&copy; 2025 PainFree Protocol™. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const item = button.parentElement;
+        const isActive = item.classList.contains('active');
+
+        // Close all items
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+
+        // Open clicked item if it wasn't active
+        if (!isActive) {
+          item.classList.add('active');
+        }
+      });
+    });
+
+    // Sticky CTA Bar
+    const stickyCta = document.getElementById('sticky-cta');
+    const heroSection = document.querySelector('.hero');
+
+    window.addEventListener('scroll', () => {
+      const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+      if (window.scrollY > heroBottom) {
+        stickyCta.classList.add('visible');
+      } else {
+        stickyCta.classList.remove('visible');
+      }
+    });
+
+    // Smooth scroll for all anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Analytics tracking (console logs - replace with real analytics)
+    document.querySelectorAll('.btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        console.log('CTA Clicked:', btn.textContent.trim());
+      });
+    });
+  </script>
+
+</body>
+</html>

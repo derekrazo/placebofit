@@ -1,0 +1,129 @@
+/* Testimonials Section */
+.testimonials {
+  background-color: var(--color-bg-light);
+}
+
+.testimonials h2 {
+  font-size: var(--font-size-h1);
+  margin-bottom: var(--spacing-md);
+}
+
+.testimonials__videos {
+  margin-bottom: var(--spacing-xl);
+}
+
+.testimonial-video {
+  text-align: center;
+}
+
+.video-thumbnail {
+  position: relative;
+  border-radius: var(--border-radius-md);
+  overflow: hidden;
+  margin-bottom: var(--spacing-md);
+  background-color: var(--color-bg-mid);
+  aspect-ratio: 16 / 9;
+  cursor: pointer;
+  transition: transform var(--transition-fast);
+}
+
+.video-thumbnail:hover {
+  transform: scale(1.02);
+}
+
+.video-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: rgba(46, 91, 136, 0.9);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: all var(--transition-fast);
+}
+
+.video-thumbnail:hover .play-button {
+  background-color: var(--color-primary-blue);
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.testimonial-title {
+  font-size: var(--font-size-h4);
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-dark);
+}
+
+.testimonial-info {
+  font-size: var(--font-size-small);
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-sm);
+}
+
+.testimonial-quote {
+  font-family: var(--font-secondary);
+  font-style: italic;
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-mid);
+  margin-bottom: 0;
+}
+
+.testimonials__stats {
+  margin-top: var(--spacing-xxl);
+}
+
+.stats-bar {
+  padding: var(--spacing-xl) var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
+}
+
+.stats-bar__headline {
+  font-size: var(--font-size-h4);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--spacing-lg);
+}
+
+.stats-bar__numbers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.stat-item {
+  flex: 1;
+}
+
+.stat-big {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  margin-bottom: var(--spacing-sm);
+}
+
+.stat-label {
+  font-size: var(--font-size-body);
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .stats-bar__numbers {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .stat-big {
+    font-size: 64px;
+  }
+}

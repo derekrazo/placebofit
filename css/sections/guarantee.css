@@ -1,0 +1,50 @@
+/* Guarantee Section */
+.guarantee {
+  background: linear-gradient(180deg, var(--color-primary-blue) 0%, var(--color-primary-blue-dark) 100%);
+  color: var(--color-white);
+}
+
+.guarantee__icon {
+  font-size: 80px;
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.guarantee h2 {
+  color: var(--color-white);
+}
+
+.guarantee__terms {
+  margin-bottom: var(--spacing-xl);
+}
+
+.guarantee__requirements,
+.guarantee__outcomes {
+  list-style: none;
+  padding: 0;
+  margin: var(--spacing-md) 0;
+  text-align: left;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.guarantee__requirements li,
+.guarantee__outcomes li {
+  margin-bottom: var(--spacing-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+.guarantee__why {
+  max-width: 700px;
+  margin: var(--spacing-xl) auto;
+  text-align: left;
+}
+
+.guarantee__why h3 {
+  text-align: center;
+}
+
+.guarantee button {
+  margin-top: var(--spacing-lg);
+}

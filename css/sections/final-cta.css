@@ -1,0 +1,131 @@
+/* Final CTA Section */
+.final-cta {
+  background: linear-gradient(180deg, var(--color-bg-light) 0%, var(--color-white) 100%);
+}
+
+.final-cta h2 {
+  font-size: var(--font-size-h1);
+  color: var(--color-text-dark);
+}
+
+.final-cta__comparison {
+  margin: var(--spacing-xl) 0;
+}
+
+.comparison-option {
+  padding: var(--spacing-xl);
+  text-align: left;
+}
+
+.comparison-icon {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.comparison-option h3 {
+  text-align: center;
+  font-size: var(--font-size-h3);
+  margin-bottom: var(--spacing-lg);
+}
+
+.comparison-option ul {
+  list-style: none;
+  padding: 0;
+}
+
+.comparison-option ul li {
+  margin-bottom: var(--spacing-md);
+  line-height: var(--line-height-relaxed);
+  font-size: var(--font-size-body);
+}
+
+.final-cta__urgency {
+  max-width: 700px;
+  margin: var(--spacing-xl) auto;
+  text-align: center;
+  padding: var(--spacing-xl);
+}
+
+.final-cta__urgency ul {
+  list-style: none;
+  padding: 0;
+}
+
+.final-cta__urgency ul li {
+  margin-bottom: var(--spacing-sm);
+}
+
+.countdown-timer {
+  margin-top: var(--spacing-lg);
+}
+
+.countdown-display {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 70px;
+}
+
+.countdown-number {
+  font-size: 48px;
+  font-weight: var(--font-weight-bold);
+  line-height: 1;
+  color: var(--color-primary-blue);
+  margin-bottom: var(--spacing-xs);
+}
+
+.countdown-label {
+  font-size: var(--font-size-small);
+  color: var(--color-text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.final-cta__buttons {
+  margin-top: var(--spacing-xl);
+}
+
+.final-cta__buttons button {
+  margin-bottom: var(--spacing-md);
+}
+
+.final-cta__buttons p {
+  font-size: var(--font-size-small);
+  color: var(--color-text-light);
+  margin-bottom: var(--spacing-lg);
+}
+
+.final-cta__trust {
+  margin-top: var(--spacing-lg);
+}
+
+.final-cta__ps {
+  max-width: 700px;
+  margin: var(--spacing-xl) auto 0;
+  text-align: left;
+  padding: var(--spacing-lg);
+  background-color: var(--color-bg-light);
+  border-radius: var(--border-radius-md);
+}
+
+.final-cta__ps p {
+  line-height: var(--line-height-relaxed);
+}
+
+@media (min-width: 768px) {
+  .countdown-number {
+    font-size: 64px;
+  }
+
+  .countdown-unit {
+    min-width: 100px;
+  }
+}

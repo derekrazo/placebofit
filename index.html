@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reclaim your life from chronic pain in 12 weeks. Evidence-based program using open-label placebo + pain neuroscience + AI coaching.">
+  <title>PainFree Protocol™ - End Chronic Pain Naturally</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/main.css">
+  
+  <style>
+    /* Enhanced Hero with Mesh Gradient */
+    .hero {
+      background: 
+        radial-gradient(at 20% 30%, rgba(74, 157, 126, 0.15) 0px, transparent 50%),
+        radial-gradient(at 80% 70%, rgba(46, 91, 136, 0.15) 0px, transparent 50%),
+        radial-gradient(at 50% 50%, rgba(244, 162, 97, 0.08) 0px, transparent 50%),
+        linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 50%, #EBF9F4 100%);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 6rem 0 4rem;
+    }
+
+    /* Floating shapes */
+    .hero::before {
+      content: '';
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(74, 157, 126, 0.1) 0%, transparent 70%);
+      border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+      top: -200px;
+      right: -200px;
+      animation: float 20s ease-in-out infinite;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(46, 91, 136, 0.08) 0%, transparent 70%);
+      border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+      bottom: -100px;
+      left: -100px;
+      animation: float 15s ease-in-out infinite reverse;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) rotate(0deg); }
+      33% { transform: translate(30px, -30px) rotate(120deg); }
+      66% { transform: translate(-20px, 20px) rotate(240deg); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: min(800px, 90%);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      color: var(--blue-700);
+      padding: 0.625rem 1.25rem;
+      border-radius: 2rem;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      margin-bottom: 2rem;
+      border: 1px solid rgba(46, 91, 136, 0.2);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero h1 {
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, var(--gray-900) 0%, var(--blue-700) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    .hero-subtitle {
+      font-size: var(--text-xl);
+      color: var(--gray-700);
+      margin-bottom: 2.5rem;
+      line-height: var(--leading-relaxed);
+      animation: fadeIn 0.8s ease-out 0.2s both;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      animation: fadeIn 0.8s ease-out 0.4s both;
+    }
+
+    .hero-trust {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(20px);
+      border-radius: 1.25rem;
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      box-shadow: var(--shadow-lg);
+      animation: fadeIn 0.8s ease-out 0.6s both;
+    }
+
+    @media (min-width: 640px) {
+      .hero-trust {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-trust {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--gray-700);
+    }
+
+    /* Enhanced Cards */
+    .solution-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    @media (min-width: 1024px) {
+      .solution-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+      }
+    }
+
+    .solution-card {
+      background: linear-gradient(135deg, var(--white) 0%, var(--gray-100) 100%);
+      padding: 2.5rem;
+      border-radius: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      border-top: 4px solid var(--blue-700);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .solution-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: linear-gradient(135deg, rgba(74, 157, 126, 0.05) 0%, transparent 100%);
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .solution-card:hover::before {
+      opacity: 1;
+    }
+
+    .solution-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .solution-icon {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+      display: block;
+      filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));
+    }
+
+    /* Enhanced Pricing */
+    .pricing {
+      background: 
+        radial-gradient(at 30% 20%, rgba(74, 157, 126, 0.08) 0px, transparent 50%),
+        radial-gradient(at 70% 80%, rgba(46, 91, 136, 0.08) 0px, transparent 50%),
+        linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 100%);
+      padding: 6rem 0;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+      align-items: stretch;
+    }
+
+    @media (min-width: 1024px) {
+      .pricing-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+      }
+    }
+
+    .pricing-card {
+      background: var(--white);
+      padding: 2.5rem;
+      border-radius: 1.5rem;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .pricing-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .pricing-card.featured {
+      background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%);
+      color: var(--white);
+      transform: scale(1.05);
+      border: 3px solid var(--amber-500);
+      box-shadow: 0 20px 40px rgba(46, 91, 136, 0.3);
+    }
+
+    .pricing-card.featured:hover {
+      transform: scale(1.08) translateY(-6px);
+    }
+
+    .pricing-features {
+      list-style: none;
+      margin: 2rem 0;
+      flex: 1;
+    }
+
+    .pricing-features li {
+      display: flex;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+
+    /* Stat Counter Animation */
+    .stat-number {
+      font-size: clamp(4rem, 10vw, 6rem);
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--green-600) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    /* Blog Cards */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .blog-card {
+      background: var(--white);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: all 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .blog-card-header {
+      height: 200px;
+      background: linear-gradient(135deg, var(--blue-100) 0%, var(--green-100) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+    }
+
+    .blog-card-body {
+      padding: 2rem;
+    }
+
+    .blog-card h3 {
+      margin-bottom: 1rem;
+      color: var(--gray-900);
+    }
+
+    .blog-card p {
+      color: var(--gray-700);
+      margin-bottom: 1.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .btn {
+        width: 100%;
+      }
+      
+      .hero-cta-group {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="site-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">PainFree Protocol™</a>
+
+      <ul class="nav-links">
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="index.html#pricing" class="nav-cta">Get Started</a></li>
+      </ul>
+
+      <button class="mobile-toggle" aria-label="Menu">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Evidence-Based • No Medications • No Surgery</div>
+
+        <h1>Reclaim Your Life from Chronic Pain in 12 Weeks</h1>
+
+        <p class="hero-subtitle">
+          Activate your brain's natural pain relief system using open-label placebo + pain neuroscience + AI coaching
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#pricing" class="btn btn-primary">Start Your Journey →</a>
+          <a href="#how-it-works" class="btn btn-outline">Learn How</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span style="color: var(--green-600); font-size: 1.25rem;">✓</span>
+            <span>2,000+ Success Stories</span>
+          </div>
+          <div class="trust-item">
+            <span style="color: var(--green-600); font-size: 1.25rem;">✓</span>
+            <span>Published Research</span>
+          </div>
+          <div class="trust-item">
+            <span style="color: var(--green-600); font-size: 1.25rem;">✓</span>
+            <span>90-Day Guarantee</span>
+          </div>
+          <div class="trust-item">
+            <span style="color: var(--green-600); font-size: 1.25rem;">✓</span>
+            <span>Medical Advisory Board</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem/Solution Section -->
+  <section class="problem-solution">
+    <div class="container container-narrow">
+      <h2 class="text-center">You're Not Broken - Your Brain Just Needs Retraining</h2>
+
+      <div class="solution-grid">
+        <div class="solution-card reveal">
+          <div class="solution-icon">🧠</div>
+          <h4>Open-Label Placebo</h4>
+          <p>Activates your endogenous opioid system - even when you know it's placebo. Brain imaging proves it works.</p>
+        </div>
+
+        <div class="solution-card reveal">
+          <div class="solution-icon">📚</div>
+          <h4>Pain Neuroscience Education</h4>
+          <p>Understand WHY pain persists and HOW to retrain your nervous system. Knowledge reduces threat, reduces pain.</p>
+        </div>
+
+        <div class="solution-card reveal">
+          <div class="solution-icon">🤝</div>
+          <h4>AI + Human Coaching</h4>
+          <p>Daily AI support + weekly human coaching. Accountability creates consistency, consistency creates results.</p>
+        </div>
+      </div>
+
+      <div style="background: linear-gradient(135deg, var(--blue-100) 0%, var(--green-100) 100%); padding: 3rem; border-radius: 1.5rem; text-align: center; margin-top: 4rem; border: 2px solid var(--blue-500);">
+        <div style="font-size: clamp(4rem, 10vw, 6rem); font-weight: 800; background: linear-gradient(135deg, var(--blue-700) 0%, var(--green-600) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; line-height: 1; margin-bottom: 1rem;">85%</div>
+        <p style="font-size: var(--text-lg); font-weight: 600; margin: 0;">reduce pain by 2+ points and regain activities</p>
+      </div>
+
+      <div class="text-center mt-xl">
+        <a href="#pricing" class="btn btn-primary">Yes, I Want Relief →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" style="padding: var(--space-2xl) 0; background: var(--white);">
+    <div class="container container-narrow">
+      <h2 class="text-center mb-lg">How the PainFree Protocol™ Works</h2>
+
+      <div style="display: grid; gap: 3rem; margin-top: 3rem;">
+        <!-- Week 1-2 -->
+        <div class="reveal" style="display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: start;">
+          <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-900) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem; font-weight: 800; flex-shrink: 0;">1</div>
+          <div>
+            <h3 style="margin-bottom: 1rem;">Foundation: Understanding Your Pain (Weeks 1-2)</h3>
+            <p>Begin with comprehensive pain neuroscience education that rewires your brain's threat response. Learn why chronic pain persists even after healing, and how your nervous system became sensitized. Complete the OLP activation protocol—receiving clearly labeled placebo pills while learning the science of how they activate endogenous opioid release.</p>
+            <ul style="margin-top: 1rem; padding-left: 2rem;">
+              <li>Daily 10-minute pain neuroscience lessons</li>
+              <li>Start OLP protocol with provided pills</li>
+              <li>Establish baseline pain tracking</li>
+              <li>Meet your AI coach Clara</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Week 3-6 -->
+        <div class="reveal" style="display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: start;">
+          <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--green-600) 0%, var(--green-500) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem; font-weight: 800; flex-shrink: 0;">2</div>
+          <div>
+            <h3 style="margin-bottom: 1rem;">Rewiring: Building New Neural Pathways (Weeks 3-6)</h3>
+            <p>Dive into graded motor imagery, mindful movement, and cognitive reconditioning exercises proven to reduce central sensitization. Your AI coach personalizes daily practices based on your pain condition, triggers, and progress data. Weekly human coaching sessions (Transformation+ tiers) ensure you're applying techniques correctly.</p>
+            <ul style="margin-top: 1rem; padding-left: 2rem;">
+              <li>Graded exposure to feared movements</li>
+              <li>Pain reprocessing therapy exercises</li>
+              <li>Stress & sleep optimization protocols</li>
+              <li>Weekly coaching check-ins (paid tiers)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Week 7-12 -->
+        <div class="reveal" style="display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: start;">
+          <div style="width: 80px; height: 80px; background: linear-gradient(135deg, var(--amber-600) 0%, var(--amber-500) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem; font-weight: 800; flex-shrink: 0;">3</div>
+          <div>
+            <h3 style="margin-bottom: 1rem;">Integration: Making It Stick (Weeks 7-12)</h3>
+            <p>Solidify neuroplastic changes through consistent practice and real-world application. Return to activities you've been avoiding—hiking, playing with your kids, exercising without fear. Build flare-up management skills so temporary pain increases don't derail your progress. Graduate with a personalized maintenance plan.</p>
+            <ul style="margin-top: 1rem; padding-left: 2rem;">
+              <li>Activity resumption roadmap</li>
+              <li>Flare-up navigation strategies</li>
+              <li>Long-term maintenance protocol</li>
+              <li>Graduation & ongoing support access</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div style="background: linear-gradient(135deg, var(--green-100) 0%, var(--blue-100) 100%); padding: 2.5rem; border-radius: 1rem; margin-top: 4rem; border-left: 6px solid var(--green-600);">
+        <h4 style="color: var(--green-600); margin-bottom: 1rem;">Why 12 Weeks?</h4>
+        <p style="margin-bottom: 0;">Neuroplastic change takes time. Research shows 8-12 weeks is the sweet spot for reconditioning your nervous system's pain response. Too short and changes don't stick. We've optimized the timeline based on peer-reviewed pain reprocessing therapy protocols.</p>
+      </div>
+
+      <div class="text-center" style="margin-top: 3rem;">
+        <a href="#pricing" class="btn btn-primary">Choose Your Program →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section style="padding: var(--space-2xl) 0; background: linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 100%);">
+    <div class="container">
+      <h2 class="text-center mb-lg">Real People, Real Results</h2>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+        <!-- Testimonial 1 -->
+        <div class="reveal" style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow-md);">
+          <div style="color: var(--amber-500); font-size: 2rem; margin-bottom: 1rem;">★★★★★</div>
+          <p style="font-style: italic; margin-bottom: 1.5rem;">"I was skeptical about placebos, but the science convinced me to try. Within 4 weeks, my lower back pain dropped from 7/10 to 3/10. I'm hiking again for the first time in 3 years."</p>
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-500) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">SM</div>
+            <div>
+              <div style="font-weight: 700;">Sarah M.</div>
+              <div style="font-size: var(--text-sm); color: var(--gray-500);">Lower Back Pain, 3 years</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="reveal" style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow-md);">
+          <div style="color: var(--amber-500); font-size: 2rem; margin-bottom: 1rem;">★★★★★</div>
+          <p style="font-style: italic; margin-bottom: 1.5rem;">"The pain neuroscience education alone changed my life. Understanding that pain doesn't equal damage gave me permission to move again. The coaching kept me accountable."</p>
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, var(--green-600) 0%, var(--green-500) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">JT</div>
+            <div>
+              <div style="font-weight: 700;">James T.</div>
+              <div style="font-size: var(--text-sm); color: var(--gray-500);">Chronic Neck Pain, 5 years</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="reveal" style="background: white; padding: 2rem; border-radius: 1rem; box-shadow: var(--shadow-md);">
+          <div style="color: var(--amber-500); font-size: 2rem; margin-bottom: 1rem;">★★★★★</div>
+          <p style="font-style: italic; margin-bottom: 1.5rem;">"I tried everything—PT, injections, medications. Nothing worked long-term. This program taught me my brain was protecting me too much. Pain is down 60% after 10 weeks."</p>
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <div style="width: 50px; height: 50px; background: linear-gradient(135deg, var(--amber-600) 0%, var(--amber-500) 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: 700;">LK</div>
+            <div>
+              <div style="font-weight: 700;">Lisa K.</div>
+              <div style="font-size: var(--text-sm); color: var(--gray-500);">Fibromyalgia, 8 years</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section style="padding: var(--space-2xl) 0; background: var(--white);">
+    <div class="container container-narrow">
+      <h2 class="text-center mb-lg">Frequently Asked Questions</h2>
+
+      <div style="display: grid; gap: 1.5rem; margin-top: 3rem;">
+        <!-- FAQ 1 -->
+        <details class="reveal" style="background: var(--gray-100); padding: 2rem; border-radius: 1rem; border-left: 4px solid var(--blue-700);">
+          <summary style="font-weight: 700; font-size: var(--text-lg); cursor: pointer; color: var(--gray-900);">How can placebo pills work if I know they're placebo?</summary>
+          <p style="margin-top: 1rem; padding-left: 1rem;">Harvard research shows that open-label placebos activate the same endogenous opioid pathways as traditional placebos. Your brain's learned association between pill-taking and relief is so strong it works even with transparency. Brain imaging confirms real neurological changes.</p>
+        </details>
+
+        <!-- FAQ 2 -->
+        <details class="reveal" style="background: var(--gray-100); padding: 2rem; border-radius: 1rem; border-left: 4px solid var(--blue-700);">
+          <summary style="font-weight: 700; font-size: var(--text-lg); cursor: pointer; color: var(--gray-900);">Will this work if I'm skeptical?</summary>
+          <p style="margin-top: 1rem; padding-left: 1rem;">Yes. Studies show open-label placebo works even in self-described skeptics. The neurological mechanisms (conditioning, expectation, pain gate modulation) operate below conscious belief. Your skepticism won't prevent clinical benefit.</p>
+        </details>
+
+        <!-- FAQ 3 -->
+        <details class="reveal" style="background: var(--gray-100); padding: 2rem; border-radius: 1rem; border-left: 4px solid var(--blue-700);">
+          <summary style="font-weight: 700; font-size: var(--text-lg); cursor: pointer; color: var(--gray-900);">What if I've tried everything and nothing has worked?</summary>
+          <p style="margin-top: 1rem; padding-left: 1rem;">Most "everything" focuses on fixing structural problems or managing symptoms. This program retrains your nervous system's pain processing. If you have neuroplastic pain (pain persisting beyond healing), this addresses the root cause—not just symptoms.</p>
+        </details>
+
+        <!-- FAQ 4 -->
+        <details class="reveal" style="background: var(--gray-100); padding: 2rem; border-radius: 1rem; border-left: 4px solid var(--blue-700);">
+          <summary style="font-weight: 700; font-size: var(--text-lg); cursor: pointer; color: var(--gray-900);">Can I continue my current pain medications?</summary>
+          <p style="margin-top: 1rem; padding-left: 1rem;">Yes. This program complements (not replaces) medical care. Many participants gradually reduce medications with their doctor's guidance as pain improves. Always consult your physician before changing medications.</p>
+        </details>
+
+        <!-- FAQ 5 -->
+        <details class="reveal" style="background: var(--gray-100); padding: 2rem; border-radius: 1rem; border-left: 4px solid var(--blue-700);">
+          <summary style="font-weight: 700; font-size: var(--text-lg); cursor: pointer; color: var(--gray-900);">What's the time commitment?</summary>
+          <p style="margin-top: 1rem; padding-left: 1rem;">15-30 minutes daily for education, OLP protocol, and exercises. Weekly coaching sessions are 30-45 minutes (Transformation+ tiers). Less time than you currently spend managing pain, doctor visits, and treatments that don't work.</p>
+        </details>
+
+        <!-- FAQ 6 -->
+        <details class="reveal" style="background: var(--gray-100); padding: 2rem; border-radius: 1rem; border-left: 4px solid var(--blue-700);">
+          <summary style="font-weight: 700; font-size: var(--text-lg); cursor: pointer; color: var(--gray-900);">What if it doesn't work for me?</summary>
+          <p style="margin-top: 1rem; padding-left: 1rem;">All programs include results-based guarantees. If you complete the program as prescribed and see zero improvement, we refund you. We only succeed if you succeed.</p>
+        </details>
+      </div>
+
+      <div class="text-center" style="margin-top: 3rem;">
+        <a href="blog/addressing-doubts.html" class="btn btn-outline">Read More Answers →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Before Pricing -->
+  <section style="padding: var(--space-xl) 0; background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%); color: white; text-align: center;">
+    <div class="container container-narrow">
+      <h2 style="color: white; margin-bottom: 1rem;">You've Suffered Long Enough</h2>
+      <p style="color: rgba(255,255,255,0.9); font-size: var(--text-lg); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">Join 2,000+ people who've reduced chronic pain through evidence-based neuroscience—not medications, surgery, or empty promises.</p>
+      <a href="#pricing" class="btn btn-secondary">View Pricing & Choose Your Path →</a>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2 class="text-center">Choose Your Path to Pain Freedom</h2>
+      <p class="text-center mb-lg">All plans include the core PainFree Protocol™ - choose your level of support</p>
+
+      <div class="pricing-grid">
+        <!-- Foundation -->
+        <div class="pricing-card reveal">
+          <h3>Foundation</h3>
+          <div class="price" style="font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 800; color: var(--blue-700); margin-bottom: 0.5rem;">
+            $297<span style="font-size: 1rem; color: var(--gray-500); font-weight: 400;"> one-time</span>
+          </div>
+          <p style="color: var(--gray-500); font-size: var(--text-sm); margin-bottom: 1.5rem;">or $47/month</p>
+
+          <ul class="pricing-features">
+            <li><span style="color: var(--green-600);">✓</span> OLP Activation Protocol</li>
+            <li><span style="color: var(--green-600);">✓</span> Pain Neuroscience Education</li>
+            <li><span style="color: var(--green-600);">✓</span> Daily Rituals Program</li>
+            <li><span style="color: var(--green-600);">✓</span> AI Coach (24/7)</li>
+            <li><span style="color: var(--green-600);">✓</span> Progress Tracking App</li>
+          </ul>
+
+          <div style="background: var(--green-100); color: var(--green-600); padding: 1rem; border-radius: 0.5rem; font-size: var(--text-sm); font-weight: 600; text-align: center; margin-top: 1rem; border: 2px solid var(--green-500);">
+            60-Day Money-Back Guarantee
+          </div>
+
+          <a href="#" class="btn btn-outline" style="margin-top: 1.5rem;">Start Foundation</a>
+        </div>
+
+        <!-- Transformation (Featured) -->
+        <div class="pricing-card featured reveal">
+          <div style="position: absolute; top: -15px; right: 20px; background: linear-gradient(135deg, var(--amber-500) 0%, var(--amber-600) 100%); color: var(--white); padding: 0.5rem 1rem; border-radius: 2rem; font-size: var(--text-sm); font-weight: 700; box-shadow: var(--shadow-md);">
+            ⭐ MOST POPULAR
+          </div>
+
+          <h3>Transformation</h3>
+          <div class="price" style="font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 800; color: var(--white); margin-bottom: 0.5rem;">
+            $1,997<span style="font-size: 1rem; color: rgba(255,255,255,0.8); font-weight: 400;"> one-time</span>
+          </div>
+          <p style="color: rgba(255,255,255,0.8); font-size: var(--text-sm); margin-bottom: 1.5rem;">or $197/month</p>
+
+          <ul class="pricing-features">
+            <li style="color: rgba(255,255,255,0.95);"><span>✓</span> Everything in Foundation</li>
+            <li style="color: rgba(255,255,255,0.95);"><span>✓</span> 12 Weekly 1-on-1 Coaching</li>
+            <li style="color: rgba(255,255,255,0.95);"><span>✓</span> Clara Pro (Advanced AI)</li>
+            <li style="color: rgba(255,255,255,0.95);"><span>✓</span> Condition-Specific Track</li>
+            <li style="color: rgba(255,255,255,0.95);"><span>✓</span> Live Group Coaching</li>
+            <li style="color: rgba(255,255,255,0.95);"><span>✓</span> 3-Month OLP Pills FREE</li>
+          </ul>
+
+          <div style="background: rgba(255,255,255,0.2); color: var(--white); padding: 1rem; border-radius: 0.5rem; font-size: var(--text-sm); font-weight: 600; text-align: center; margin-top: 1rem; border: 2px solid rgba(255,255,255,0.4);">
+            90-Day Results Guarantee
+          </div>
+
+          <a href="#" class="btn" style="background: var(--white); color: var(--blue-900); margin-top: 1.5rem;">Join Transformation →</a>
+        </div>
+
+        <!-- Freedom Intensive -->
+        <div class="pricing-card reveal">
+          <div style="position: absolute; top: -15px; right: 20px; background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%); color: var(--white); padding: 0.5rem 1rem; border-radius: 2rem; font-size: var(--text-sm); font-weight: 700; box-shadow: var(--shadow-md);">
+            🏆 PREMIUM
+          </div>
+
+          <h3>Freedom Intensive</h3>
+          <div class="price" style="font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 800; color: var(--blue-700); margin-bottom: 0.5rem;">
+            $4,997<span style="font-size: 1rem; color: var(--gray-500); font-weight: 400;"> one-time</span>
+          </div>
+          <p style="color: var(--gray-500); font-size: var(--text-sm); margin-bottom: 1.5rem;">or $497/month</p>
+
+          <ul class="pricing-features">
+            <li><span style="color: var(--green-600);">✓</span> Everything in Transformation</li>
+            <li><span style="color: var(--green-600);">✓</span> Bi-Weekly 30-Min Coaching</li>
+            <li><span style="color: var(--green-600);">✓</span> Same-Day Coach Response</li>
+            <li><span style="color: var(--green-600);">✓</span> All 5 Condition Tracks</li>
+            <li><span style="color: var(--green-600);">✓</span> Private Mastermind</li>
+            <li><span style="color: var(--green-600);">✓</span> Lifetime Booster Sessions</li>
+          </ul>
+
+          <div style="background: var(--green-100); color: var(--green-600); padding: 1rem; border-radius: 0.5rem; font-size: var(--text-sm); font-weight: 600; text-align: center; margin-top: 1rem; border: 2px solid var(--green-500);">
+            6-Month Results Guarantee
+          </div>
+
+          <a href="#" class="btn btn-primary" style="margin-top: 1.5rem;">Apply for Freedom →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4>PainFree Protocol™</h4>
+          <p>Activate Your Brain's Natural Pain Relief System</p>
+        </div>
+
+        <div class="footer-column">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#pricing">Foundation</a></li>
+            <li><a href="#pricing">Transformation</a></li>
+            <li><a href="#pricing">Freedom Intensive</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="resources.html">Blog</a></li>
+            <li><a href="blog/the-science.html">The Science</a></li>
+            <li><a href="blog/our-approach.html">Our Approach</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Terms</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p><strong>MEDICAL DISCLAIMER:</strong> PainFree Protocol™ is a wellness program, not medical treatment. Always consult your physician.</p>
+        <p style="margin-top: 1rem;">&copy; 2025 PainFree Protocol™. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

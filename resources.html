@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evidence-based resources about chronic pain management, open-label placebo research, and pain neuroscience education.">
+  <title>Resources - PainFree Protocol™</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    .resources-hero {
+      background:
+        radial-gradient(at 30% 20%, rgba(74, 157, 126, 0.12) 0px, transparent 50%),
+        radial-gradient(at 70% 80%, rgba(46, 91, 136, 0.12) 0px, transparent 50%),
+        linear-gradient(135deg, #EFF6FF 0%, #E0F2FE 100%);
+      padding: var(--space-2xl) 0 var(--space-xl);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .resources-hero::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(74, 157, 126, 0.08) 0%, transparent 70%);
+      border-radius: 50%;
+      animation: float 15s ease-in-out infinite;
+    }
+
+    .resources-intro {
+      max-width: 800px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .resources-intro h1 {
+      margin-bottom: 1rem;
+    }
+
+    .resources-intro p {
+      font-size: var(--text-lg);
+      color: var(--gray-700);
+      line-height: var(--leading-relaxed);
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 2rem;
+      margin-top: var(--space-lg);
+    }
+
+    .blog-card {
+      background: var(--white);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      transition: all 0.4s ease;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(135deg, var(--green-600) 0%, var(--blue-700) 100%);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+
+    .blog-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .blog-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-xl);
+    }
+
+    .blog-card-header {
+      padding: 2rem;
+      background:
+        radial-gradient(at 80% 20%, rgba(74, 157, 126, 0.08) 0px, transparent 50%),
+        linear-gradient(135deg, #F7F9FB 0%, #EFF6FF 100%);
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    .blog-tag {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--blue-700) 0%, var(--blue-900) 100%);
+      color: var(--white);
+      padding: 0.25rem 0.75rem;
+      border-radius: 2rem;
+      font-size: var(--text-xs);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 1rem;
+    }
+
+    .blog-card h3 {
+      font-size: var(--text-xl);
+      margin-bottom: 0.5rem;
+      color: var(--gray-900);
+    }
+
+    .blog-card-body {
+      padding: 2rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-excerpt {
+      color: var(--gray-700);
+      line-height: var(--leading-relaxed);
+      margin-bottom: 1.5rem;
+      flex: 1;
+    }
+
+    .blog-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: var(--text-sm);
+      color: var(--gray-500);
+      margin-bottom: 1.5rem;
+    }
+
+    .blog-meta svg {
+      width: 16px;
+      height: 16px;
+    }
+
+    .read-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--blue-700);
+      font-weight: 700;
+      transition: gap 0.3s ease;
+    }
+
+    .read-more:hover {
+      gap: 0.75rem;
+    }
+
+    .read-more svg {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .read-more:hover svg {
+      transform: translateX(4px);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0); }
+      50% { transform: translate(-30px, -30px); }
+    }
+
+    @media (min-width: 768px) {
+      .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .blog-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="site-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">PainFree Protocol™</a>
+      <ul class="nav-links">
+        <li><a href="index.html#how-it-works">How It Works</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="index.html#pricing" class="nav-cta">Get Started</a></li>
+      </ul>
+      <button class="mobile-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="resources-hero">
+    <div class="container resources-intro">
+      <h1 class="fade-in">Evidence-Based Resources</h1>
+      <p class="fade-in">Learn about the science behind our approach, understand how chronic pain works, and discover why transparency-based methods are revolutionizing pain management.</p>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section style="padding: var(--space-xl) 0;">
+    <div class="container">
+      <div class="blog-grid">
+
+        <!-- Article 1: The Science -->
+        <article class="blog-card reveal">
+          <div class="blog-card-header">
+            <span class="blog-tag">Research</span>
+            <h3>The Science Behind Open-Label Placebo</h3>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>8 min read</span>
+            </div>
+            <p class="blog-excerpt">Discover the peer-reviewed research showing that placebos work even when you know you're taking them. Harvard studies, brain imaging evidence, and the neuroscience of pain reduction.</p>
+            <a href="blog/the-science.html" class="read-more">
+              Read Article
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 2: Our Approach -->
+        <article class="blog-card reveal">
+          <div class="blog-card-header">
+            <span class="blog-tag">Philosophy</span>
+            <h3>Our Approach: Transparency Over Trickery</h3>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>6 min read</span>
+            </div>
+            <p class="blog-excerpt">Why we reject the "positive thinking" nonsense flooding the chronic pain space. Learn about our evidence-based methodology combining pain neuroscience education with AI-powered coaching.</p>
+            <a href="blog/our-approach.html" class="read-more">
+              Read Article
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 3: Addressing Doubts -->
+        <article class="blog-card reveal">
+          <div class="blog-card-header">
+            <span class="blog-tag">FAQ</span>
+            <h3>Addressing Common Doubts</h3>
+          </div>
+          <div class="blog-card-body">
+            <div class="blog-meta">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>10 min read</span>
+            </div>
+            <p class="blog-excerpt">"This sounds too good to be true." "I've tried everything." "What if it doesn't work for me?" We address every major objection with research, logic, and real patient outcomes.</p>
+            <a href="blog/addressing-doubts.html" class="read-more">
+              Read Article
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section style="background: linear-gradient(135deg, var(--blue-900) 0%, var(--blue-700) 100%); padding: var(--space-xl) 0;">
+    <div class="container text-center">
+      <h2 style="color: var(--white); margin-bottom: 1rem;">Ready to Start Your Journey?</h2>
+      <p style="color: rgba(255, 255, 255, 0.9); font-size: var(--text-lg); margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">Join thousands who've reduced chronic pain using evidence-based methods backed by peer-reviewed research.</p>
+      <a href="index.html#pricing" class="btn btn-secondary">View Pricing Plans</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4>PainFree Protocol™</h4>
+          <p>Evidence-based chronic pain management combining open-label placebo, pain neuroscience education, and AI-powered coaching.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Program</h4>
+          <ul>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+            <li><a href="resources.html">Resources</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="blog/the-science.html">The Science</a></li>
+            <li><a href="blog/our-approach.html">Our Approach</a></li>
+            <li><a href="blog/addressing-doubts.html">Common Doubts</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Medical Disclaimer</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 PainFree Protocol. Not medical advice. Consult your healthcare provider.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
